@@ -1,0 +1,34 @@
+.course-details {
+  padding: 40px;
+  background: #0f172a;
+  color: white;
+  min-height: 100vh;
+}
+
+.course-details h1 {
+  margin-bottom: 10px;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(350px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.video-card {
+  background: #1e293b;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.video-card iframe {
+  width: 100%;
+  height: 250px;
+  border: none;
+}
+
+.video-card h3 {
+  padding: 15px;
+}

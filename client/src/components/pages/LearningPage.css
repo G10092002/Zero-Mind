@@ -1,0 +1,29 @@
+.learning-page{
+  padding:120px 60px;
+  background:#f8fafc;
+  min-height:100vh;
+}
+
+.learning-page h1{
+  font-size:55px;
+  margin-bottom:20px;
+}
+
+.learning-page p{
+  font-size:22px;
+  margin-bottom:50px;
+}
+
+.video-grid{
+  display:grid;
+  grid-template-columns:
+  repeat(auto-fit,minmax(350px,1fr));
+  gap:30px;
+}
+
+.video-grid iframe{
+  width:100%;
+  height:300px;
+  border:none;
+  border-radius:20px;
+}

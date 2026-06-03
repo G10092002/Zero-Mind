@@ -1,0 +1,38 @@
+.course-player {
+  min-height: 100vh;
+  background: #0f172a;
+  color: white;
+  padding: 40px;
+}
+
+.course-header {
+  margin-bottom: 30px;
+}
+
+.course-header h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.video-section {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(400px, 1fr));
+  gap: 25px;
+}
+
+.video-card {
+  background: #1e293b;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.video-card iframe {
+  width: 100%;
+  height: 250px;
+  border: none;
+}
+
+.video-card h3 {
+  padding: 15px;
+}
